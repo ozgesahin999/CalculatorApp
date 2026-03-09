@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Main vertical layout that holds all UI elements -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Input field for the FIRST number -->
+    <!-- ID: inputFirstNumber -->
+    <EditText
+        android:id="@+id/inputFirstNumber"
+        android:hint="Enter first number"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- Input field for the SECOND number -->
+    <!-- ID: inputSecondNumber -->
+    <EditText
+        android:id="@+id/inputSecondNumber"
+        android:hint="Enter second number"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- Button that performs ADDITION -->
+    <!-- ID: buttonPlus -->
+    <Button
+        android:id="@+id/buttonPlus"
+        android:text="+"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- Button that performs SUBTRACTION -->
+    <!-- ID: buttonMinus -->
+    <Button
+        android:id="@+id/buttonMinus"
+        android:text="-"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- Button that performs MULTIPLICATION -->
+    <!-- ID: buttonMultiply -->
+    <Button
+        android:id="@+id/buttonMultiply"
+        android:text="*"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- Button that performs DIVISION -->
+    <!-- ID: buttonDivide -->
+    <Button
+        android:id="@+id/buttonDivide"
+        android:text="/"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- Text field that displays the RESULT of the calculation -->
+    <!-- ID: textResult -->
+    <TextView
+        android:id="@+id/textResult"
+        android:text="Result will appear here"
+        android:textSize="24sp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>
+
